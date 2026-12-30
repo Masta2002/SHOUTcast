@@ -2,11 +2,11 @@ msgid ""
 msgstr ""
 "Project-Id-Version: enigma2 - shoutcast\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-19 16:44+0200\n"
+"POT-Creation-Date: 2026-12-30 20:18+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Spaeleus <spaeleus@croci.org>\n"
 "Language-Team: www.linsat.net <spaeleusòcroci.org>\n"
-"Language: \n"
+"Language: it\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -17,7 +17,10 @@ msgstr ""
 "X-Poedit-Basepath: /home/dario/Plugins/shoutcast\n"
 "X-Poedit-SearchPath-0: /home/dario/Plugins/shoutcast\n"
 
-#: ../plugin.py:885
+#, python-format
+msgid "%d minutes"
+msgstr ""
+
 #, python-format
 msgid ""
 "%s\n"
@@ -26,321 +29,365 @@ msgstr ""
 "%s\n"
 "-> Ok per tentare di nuovo..."
 
-#: ../plugin.py:585
 #, python-format
 msgid ""
 "%s\n"
-"Press green-button to try again..."
+"Press the green button to try again..."
 msgstr ""
 "%s\n"
 "Premere il tasto verde per riprovare..."
 
-#: ../plugin.py:58
 msgid ">= 128 kbps"
 msgstr ">= 128 kbps"
 
-#: ../plugin.py:58
 msgid ">= 192 kbps"
 msgstr ">= 192 kbps"
 
-#: ../plugin.py:58
 msgid ">= 256 kbps"
 msgstr ">= 256 kbps"
 
-#: ../plugin.py:58
 msgid ">= 64 kbps"
 msgstr ">= 64 kbps"
 
-#: ../plugin.py:336
+msgid "About SHOUTcast"
+msgstr ""
+
 msgid "Activate Picture in Picture"
 msgstr ""
 
-#: ../plugin.py:777
-msgid "Add current playing stream to favorite"
+msgid "Add current stream to favorites"
 msgstr "Aggiungere lo stream in riproduzione ai preferiti"
 
-#: ../plugin.py:773
-msgid "Add current selected genre to favorite"
+msgid "Add selected genre to favorites"
 msgstr "Aggiungere il genere selezionato ai preferiti"
 
-#: ../plugin.py:775
-msgid "Add current selected station to favorite"
+msgid "Add selected station to favorites"
 msgstr "Aggiungere la stazione selezionata ai preferiti"
 
-#: ../plugin.py:1294
 msgid "Add sequence number to output file"
 msgstr "Aggiungere un numero sequenziale al file di output"
 
-#: ../plugin.py:58
 msgid "All"
 msgstr "Tutti"
 
-#: ../plugin.py:1171 ../plugin.py:1177
+msgid "Audio format"
+msgstr ""
+
 #, python-format
 msgid "Audio: %s"
 msgstr "Audio: %s"
 
-#: ../plugin.py:1172 ../plugin.py:1179
+msgid "Author"
+msgstr ""
+
+msgid "Back to all favorites"
+msgstr ""
+
+msgid "Bit rate"
+msgstr "Velocità streaming"
+
 #, python-format
 msgid "Bit rate: %s kbps"
 msgstr "Bit rate: %s kbps"
 
-#: ../plugin.py:1282 ../plugin.py:1361
-msgid "Cancel"
-msgstr "Annull."
-
-#: ../plugin.py:338
 msgid "Choose action:"
 msgstr ""
 
-#: ../plugin.py:768
-msgid "Config"
-msgstr "Configurazione"
-
-#: ../plugin.py:1288
-msgid "Coverheight:"
+msgid "Close"
 msgstr ""
 
-#: ../plugin.py:1287
-msgid "Coverwidth:"
+msgid "Contributors"
 msgstr ""
 
-#: ../plugin.py:1293
+msgid "Cover"
+msgstr ""
+
 msgid "Create a directory for each stream"
 msgstr "Creare una directory per ogni stream"
 
-#: ../plugin.py:330
 msgid "Disable Picture in Picture"
 msgstr ""
 
-#: ../plugin.py:493
+msgid "Dissolve group, keep the favorites"
+msgstr ""
+
+msgid "Do not play this favorite at start"
+msgstr ""
+
 msgid "Do you really want to stop the recording?"
 msgstr "Arrestare la registrazione?"
 
-#: ../plugin.py:496
+msgid "Enter a new name for the favorite"
+msgstr "Inserire il nuovo nome per il preferito"
+
+msgid "Enter an artist or a title"
+msgstr ""
+
 msgid "Enter in minutes (0 means unlimited)"
 msgstr "In minuti (0 = illimitata)"
 
-#: ../plugin.py:822
-msgid "Enter new name for favorite item"
-msgstr "Inserire il nuovo nome per il preferito"
-
-#: ../plugin.py:845
 msgid "Enter text to search for"
 msgstr "Inserire il testo da cercare"
 
-#: ../plugin.py:461
+msgid "Enter the name of the group"
+msgstr ""
+
 #, python-format
-msgid "Error create directory %s!"
+msgid "Error creating directory %s!"
 msgstr ""
 
-#: ../plugin.py:1000
-msgid "Error downloading cover..."
+msgid "Every station gets its own folder in the recording location."
 msgstr ""
 
-#: ../plugin.py:545
 msgid "Favorite list"
 msgstr "Elenco preferiti"
 
-#: ../plugin.py:224
+#, python-format
+msgid "Favorite list: %s"
+msgstr ""
+
 msgid "Favorites"
 msgstr "Preferiti"
 
-#: ../plugin.py:334
-msgid "First play streaming!"
+msgid "First favorite"
 msgstr ""
 
-#: ../plugin.py:222
 msgid "Genres"
 msgstr "Generi"
 
-#: ../plugin.py:713
 #, python-format
 msgid "Getting %s"
 msgstr "Caricamento %s"
 
-#: ../plugin.py:228
 msgid "Getting SHOUTcast genre list..."
 msgstr "Caricamento elenco generi SHOUTcast in corso..."
 
-#: ../plugin.py:655 ../plugin.py:669
 #, python-format
 msgid ""
-"Getting streaming data from\n"
+"Getting stream data from\n"
 "%s"
 msgstr ""
 "Scaricamento dati stream da\n"
 "%s in corso"
 
-#: ../plugin.py:577
-msgid ""
-"Got 0 genres. Could be a network problem.\n"
-"Please try again..."
-msgstr ""
-
-#: ../plugin.py:778
 msgid "Hide"
 msgstr "Nascondere"
 
-#: ../plugin.py:1396
-msgid "Invalid Location"
-msgstr "Destinazione non valida"
+msgid "Hide stations with a lower bit rate."
+msgstr ""
 
-#: ../plugin.py:339 ../plugin.py:780
+msgid "License"
+msgstr ""
+
+msgid "Listen to SHOUTcast internet radio"
+msgstr "Ascoltare shoutcast radio su internet"
+
+#, python-format
+msgid "Listeners: %s"
+msgstr ""
+
+msgid "Load the open station list again after this time."
+msgstr ""
+
 msgid "Menu PiP"
 msgstr ""
 
-#: ../plugin.py:328
 msgid "Move Picture in Picture"
 msgstr ""
 
-#: ../plugin.py:706
-msgid "No streaming data found..."
+msgid "Move selected favorite to a group"
+msgstr ""
+
+msgid "New group"
+msgstr ""
+
+msgid "No group"
+msgstr ""
+
+msgid "No stations found."
+msgstr ""
+
+msgid "No stream data found..."
 msgstr "Nessuno dato stream trovato..."
 
-#: ../plugin.py:1283 ../plugin.py:1362
-msgid "OK"
-msgstr "Ok"
+msgid "Number the files in the order they were recorded."
+msgstr ""
 
-#: ../plugin.py:59
 msgid "Off"
 msgstr "Off"
 
-#: ../plugin.py:498
-msgid "Only running streamings can be recorded!"
+msgid "Only running streams can be recorded!"
 msgstr "E' possibile registrare solo gli stream in corso!"
 
-#: ../plugin.py:221 ../plugin.py:437
+msgid "Only show stations with this audio format."
+msgstr ""
+
+msgid "Play a favorite when the plugin is opened. Select it in the favorites with the menu key: 'Play this favorite at start'."
+msgstr ""
+
+msgid "Play at start"
+msgstr ""
+
+msgid "Play this favorite at start"
+msgstr ""
+
+msgid "Press OK to select the folder for recordings."
+msgstr ""
+
 msgid "Record"
 msgstr "Registrare"
 
-#: ../plugin.py:496
+msgid "Record everything into one file instead of one file per title."
+msgstr ""
+
+msgid "Record to a single file, name with timestamp"
+msgstr "Salvare in un unico file"
+
+msgid "Recording"
+msgstr ""
+
 msgid "Recording length"
 msgstr "Durata registrazione"
 
-#: ../plugin.py:1296
-msgid "Recording location:"
-msgstr "Destinazione registrazioni:"
+msgid "Recording location"
+msgstr "Destinazione registrazioni"
 
-#: ../plugin.py:289
-msgid "Recording stream station"
-msgstr "Registrazione stream in corso"
+msgid "Reload station list"
+msgstr "Ricaricare elenco stazioni"
 
-#: ../plugin.py:1291
-msgid "Reload station list:"
-msgstr "Ricaricare elenco stazioni:"
+msgid "Remove selected favorite"
+msgstr "Rimuovere il preferito selezionato"
 
-#: ../plugin.py:1292
-msgid "Rip to single file, name is timestamped"
-msgstr "Salvare in un unico file"
+msgid "Rename group"
+msgstr ""
 
-#: ../plugin.py:571 ../plugin.py:620
+msgid "Rename selected favorite"
+msgstr "Rinominare il preferito selezionato"
+
 msgid "SHOUTcast genre list"
 msgstr "Elenco generi SHOUTcast"
 
-#: ../plugin.py:1280
-#, fuzzy
-msgid "SHOUTcast setup"
-msgstr "Elenco generi SHOUTcast"
+msgid "SHOUTcast settings"
+msgstr "SHOUTcast configurazione"
 
-#: ../plugin.py:522 ../plugin.py:711 ../plugin.py:851
 #, python-format
 msgid "SHOUTcast station list for %s"
 msgstr "Elenco stazioni SHOUTcast per %s"
 
-#: ../plugin.py:768
+msgid "Screen saver"
+msgstr ""
+
 msgid "Search"
 msgstr "Ricercare"
 
-#: ../plugin.py:853
+msgid "Search a picture for the current title on the internet and show it. Without a picture the logo of the station is shown."
+msgstr ""
+
+msgid "Search for a title that is playing now"
+msgstr ""
+
 #, python-format
 msgid "Searching SHOUTcast for %s..."
 msgstr "Ricerca di SHOUTcast per %s in corso..."
 
-#: ../plugin.py:1344
-msgid "Select record path for streamripper"
+msgid "Select a group"
 msgstr ""
 
-#: ../plugin.py:1286
-msgid "Show cover:"
+msgid "Select the recording folder for streamripper"
 msgstr ""
 
-#: ../plugin.py:1289
-msgid "Show in extension menu:"
+msgid "Selected favorite"
 msgstr ""
 
-#: ../plugin.py:1061
+msgid "Settings"
+msgstr "Configurazione"
+
+msgid "Show cover"
+msgstr ""
+
+msgid "Show in extensions menu"
+msgstr ""
+
+msgid "Show large cover"
+msgstr ""
+
+msgid "Show only the title, the station and the cover on a black screen when no key was pressed for this time. Their place changes."
+msgstr ""
+
+msgid "Show the plugin in the extensions menu too. A change needs a restart of the user interface."
+msgstr ""
+
+msgid "Source code"
+msgstr ""
+
+msgid "Start a station first!"
+msgstr ""
+
+msgid "Station being recorded"
+msgstr "Registrazione stream in corso"
+
+msgid "Station list"
+msgstr ""
+
 #, python-format
 msgid "Station: %s"
 msgstr "Stazione: %s"
 
-#: ../plugin.py:223
 msgid "Stations"
 msgstr "Stazioni"
 
-#: ../plugin.py:287 ../plugin.py:484
-msgid "Stop record"
+msgid "Stop recording"
 msgstr "Stop reg."
 
-#: ../plugin.py:1017
-msgid "Stream stopped playing, playback of stream stopped!"
+msgid "Thanks to"
 msgstr ""
 
-#: ../plugin.py:1290
-msgid "Streaming rate:"
-msgstr "Velocità streaming: "
+msgid "The stream has ended, playback stopped!"
+msgstr ""
 
-#: ../plugin.py:1041
+#, python-format
+msgid "This receiver cannot decode %s streams!"
+msgstr ""
+
 #, python-format
 msgid "Title: %s"
 msgstr "Titolo: %s"
 
-#: ../plugin.py:1060
 msgid "Title: n/a"
 msgstr "Titolo: n/a"
 
-#: ../plugin.py:324
+msgid "Top 500 stations"
+msgstr ""
+
+msgid "Version"
+msgstr ""
+
 msgid "Zap focus to Picture in Picture"
 msgstr ""
 
-#: ../plugin.py:322
 msgid "Zap focus to main screen"
 msgstr ""
 
-#: ../plugin.py:59
 msgid "every five minutes"
 msgstr "ogni cinque minuti"
 
-#: ../plugin.py:59
 msgid "every minute"
 msgstr "ogni minuto"
 
-#: ../plugin.py:59
 msgid "every three minutes"
 msgstr "ogni tre minuti"
 
-#: ../plugin.py:710
 #, python-format
 msgid "genre %s"
 msgstr "Genere %s"
 
-#: ../plugin.py:148 ../plugin.py:150
-msgid "listen to shoutcast internet-radio"
-msgstr ""
-
-#: ../plugin.py:771
-msgid "remove current selected favorite"
-msgstr "Rimuovere il preferito selezionato"
-
-#: ../plugin.py:770
-msgid "rename current selected favorite"
-msgstr "Rinominare il preferito selezionato"
-
-#: ../plugin.py:850
 #, python-format
-msgid "search-criteria %s"
+msgid "search term %s"
 msgstr "criterio di ricerca %s"
 
-#: ../plugin.py:480
 msgid "streamripper not installed!"
+msgstr ""
+
+#, python-format
+msgid "title %s"
 msgstr ""

@@ -1,0 +1,389 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: shoutcast\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-30 20:18+0100\n"
+"PO-Revision-Date: \n"
+"Last-Translator: Dimitrij <dima-73@inbox.lv>\n"
+"Language-Team: Dimitrij openPLi\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Poedit-SourceCharset: utf-8\n"
+"X-Generator: Poedit 1.5.5\n"
+
+#, python-format
+msgid "%d minutes"
+msgstr ""
+
+#, python-format
+msgid ""
+"%s\n"
+"Press OK to try again..."
+msgstr ""
+"%s\n"
+"Нажмите OK, для повторной попытки..."
+
+#, python-format
+msgid ""
+"%s\n"
+"Press the green button to try again..."
+msgstr ""
+"%s\n"
+"Нажмите зелёную кнопку, для повторной попытки.."
+
+msgid ">= 128 kbps"
+msgstr ">= 128 kbps"
+
+msgid ">= 192 kbps"
+msgstr ">= 192 kbps"
+
+msgid ">= 256 kbps"
+msgstr ">= 256 kbps"
+
+msgid ">= 64 kbps"
+msgstr ">= 64 kbps"
+
+msgid "About SHOUTcast"
+msgstr ""
+
+msgid "Activate Picture in Picture"
+msgstr "Включить PiP (картинку в картинке)"
+
+msgid "Add current stream to favorites"
+msgstr "Добавить текущий играющий стрим в фавориты"
+
+msgid "Add selected genre to favorites"
+msgstr "Добавить текущий выбранный жанр в фавориты"
+
+msgid "Add selected station to favorites"
+msgstr "Добавить текущую выбранную станцию в фавориты"
+
+msgid "Add sequence number to output file"
+msgstr "Добавить порядковый номер в выходной файл"
+
+msgid "All"
+msgstr "Все"
+
+msgid "Audio format"
+msgstr ""
+
+#, python-format
+msgid "Audio: %s"
+msgstr "Аудио: %s"
+
+msgid "Author"
+msgstr ""
+
+msgid "Back to all favorites"
+msgstr ""
+
+msgid "Bit rate"
+msgstr "Скорость стриминга"
+
+#, python-format
+msgid "Bit rate: %s kbps"
+msgstr "Битрейт: %s kbps"
+
+msgid "Choose action:"
+msgstr "Выберите действие:"
+
+msgid "Close"
+msgstr ""
+
+msgid "Contributors"
+msgstr ""
+
+msgid "Cover"
+msgstr ""
+
+msgid "Create a directory for each stream"
+msgstr "Создавать директорию для каждого стрима"
+
+msgid "Disable Picture in Picture"
+msgstr "Отключить PiP (картинку в картинке)"
+
+msgid "Dissolve group, keep the favorites"
+msgstr ""
+
+msgid "Do not play this favorite at start"
+msgstr ""
+
+msgid "Do you really want to stop the recording?"
+msgstr "Вы действительно хотите остановить запись?"
+
+msgid "Enter a new name for the favorite"
+msgstr "Введите новое имя для пункта фаворита"
+
+msgid "Enter an artist or a title"
+msgstr ""
+
+msgid "Enter in minutes (0 means unlimited)"
+msgstr "Ввод в минутах (0 - без ограничений)"
+
+msgid "Enter text to search for"
+msgstr "Введите текст поиска для"
+
+msgid "Enter the name of the group"
+msgstr ""
+
+#, python-format
+msgid "Error creating directory %s!"
+msgstr "Ошибка создания директории %s!"
+
+msgid "Every station gets its own folder in the recording location."
+msgstr ""
+
+msgid "Favorite list"
+msgstr "Фаворитный список"
+
+#, python-format
+msgid "Favorite list: %s"
+msgstr ""
+
+msgid "Favorites"
+msgstr "Фавориты"
+
+msgid "First favorite"
+msgstr ""
+
+msgid "Genres"
+msgstr "Жанры"
+
+#, python-format
+msgid "Getting %s"
+msgstr "Получение %s"
+
+msgid "Getting SHOUTcast genre list..."
+msgstr "Получение списка жанров SHOUTcast..."
+
+#, python-format
+msgid ""
+"Getting stream data from\n"
+"%s"
+msgstr ""
+"Получение данных стрима из\n"
+"%s"
+
+msgid "Hide"
+msgstr "Скрыть"
+
+msgid "Hide stations with a lower bit rate."
+msgstr ""
+
+msgid "License"
+msgstr ""
+
+msgid "Listen to SHOUTcast internet radio"
+msgstr "интернет-радио shoutcast"
+
+#, python-format
+msgid "Listeners: %s"
+msgstr ""
+
+msgid "Load the open station list again after this time."
+msgstr ""
+
+msgid "Menu PiP"
+msgstr "Меню PiP"
+
+msgid "Move Picture in Picture"
+msgstr "Переместить картинку в картинке"
+
+msgid "Move selected favorite to a group"
+msgstr ""
+
+msgid "New group"
+msgstr ""
+
+msgid "No group"
+msgstr ""
+
+msgid "No stations found."
+msgstr ""
+
+msgid "No stream data found..."
+msgstr "Нет найденных данных стриминга..."
+
+msgid "Number the files in the order they were recorded."
+msgstr ""
+
+msgid "Off"
+msgstr "ВЫКЛ"
+
+msgid "Only running streams can be recorded!"
+msgstr "Только играющие стриминги могут быть записаны!"
+
+msgid "Only show stations with this audio format."
+msgstr ""
+
+msgid "Play a favorite when the plugin is opened. Select it in the favorites with the menu key: 'Play this favorite at start'."
+msgstr ""
+
+msgid "Play at start"
+msgstr ""
+
+msgid "Play this favorite at start"
+msgstr ""
+
+msgid "Press OK to select the folder for recordings."
+msgstr ""
+
+msgid "Record"
+msgstr "Запись"
+
+msgid "Record everything into one file instead of one file per title."
+msgstr ""
+
+msgid "Record to a single file, name with timestamp"
+msgstr "Рип в одном файле, имя с датой"
+
+msgid "Recording"
+msgstr ""
+
+msgid "Recording length"
+msgstr "Продолжительность записи"
+
+msgid "Recording location"
+msgstr "Дериктория записи (нажмите ОК для выбора)"
+
+msgid "Reload station list"
+msgstr "Перезагружать список станций"
+
+msgid "Remove selected favorite"
+msgstr "Удалить выбранный фаворит"
+
+msgid "Rename group"
+msgstr ""
+
+msgid "Rename selected favorite"
+msgstr "Переименовать выбранный фаворит"
+
+msgid "SHOUTcast genre list"
+msgstr "Список жанров SHOUTcast"
+
+msgid "SHOUTcast settings"
+msgstr "Настройки SHOUTcast"
+
+#, python-format
+msgid "SHOUTcast station list for %s"
+msgstr "Список станций SHOUTcastдля - %s"
+
+msgid "Screen saver"
+msgstr ""
+
+msgid "Search"
+msgstr "Поиск"
+
+msgid "Search a picture for the current title on the internet and show it. Without a picture the logo of the station is shown."
+msgstr ""
+
+msgid "Search for a title that is playing now"
+msgstr ""
+
+#, python-format
+msgid "Searching SHOUTcast for %s..."
+msgstr "Поиск в SHOUTcast для %s..."
+
+msgid "Select a group"
+msgstr ""
+
+msgid "Select the recording folder for streamripper"
+msgstr "Выбор расположения записи для streamripper"
+
+msgid "Selected favorite"
+msgstr ""
+
+msgid "Settings"
+msgstr "Конфигурация"
+
+msgid "Show cover"
+msgstr "Показать обложку"
+
+msgid "Show in extensions menu"
+msgstr "Показать плагин в меню дополнений"
+
+msgid "Show large cover"
+msgstr ""
+
+msgid "Show only the title, the station and the cover on a black screen when no key was pressed for this time. Their place changes."
+msgstr ""
+
+msgid "Show the plugin in the extensions menu too. A change needs a restart of the user interface."
+msgstr ""
+
+msgid "Source code"
+msgstr ""
+
+msgid "Start a station first!"
+msgstr "Первое, запустите воспроизведение стрима!"
+
+msgid "Station being recorded"
+msgstr "Запись станции стрима"
+
+msgid "Station list"
+msgstr ""
+
+#, python-format
+msgid "Station: %s"
+msgstr "Станция: %s"
+
+msgid "Stations"
+msgstr "Станции"
+
+msgid "Stop recording"
+msgstr "Остановка записи"
+
+msgid "Thanks to"
+msgstr ""
+
+msgid "The stream has ended, playback stopped!"
+msgstr "Стрим перестал проигрываться, воспроизведение стрима остановилось!"
+
+#, python-format
+msgid "This receiver cannot decode %s streams!"
+msgstr ""
+
+#, python-format
+msgid "Title: %s"
+msgstr "Название: %s"
+
+msgid "Title: n/a"
+msgstr "Название: n/a"
+
+msgid "Top 500 stations"
+msgstr ""
+
+msgid "Version"
+msgstr ""
+
+msgid "Zap focus to Picture in Picture"
+msgstr "Переключение в экране PiP"
+
+msgid "Zap focus to main screen"
+msgstr "Переключение в главном экране"
+
+msgid "every five minutes"
+msgstr "каждые пять минут"
+
+msgid "every minute"
+msgstr "каждую минуту"
+
+msgid "every three minutes"
+msgstr "каждые три минуты"
+
+#, python-format
+msgid "genre %s"
+msgstr "жанр %s"
+
+#, python-format
+msgid "search term %s"
+msgstr "критерии поиска %s"
+
+msgid "streamripper not installed!"
+msgstr "streamripper не установлен!"
+
+#, python-format
+msgid "title %s"
+msgstr ""
