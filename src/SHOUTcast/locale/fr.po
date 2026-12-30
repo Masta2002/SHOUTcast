@@ -1,0 +1,395 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: SHOUTcast\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-30 20:18+0100\n"
+"PO-Revision-Date: 2024-11-26 17:31+0100\n"
+"Last-Translator: Pr2 <dummy@dummy.com>\n"
+"Language-Team: OpenPLi\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: Poedit 3.4.2\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+
+#, python-format
+msgid "%d minutes"
+msgstr ""
+
+#, python-format
+msgid ""
+"%s\n"
+"Press OK to try again..."
+msgstr ""
+"%s\n"
+"Appuyez sur OK pour recommencer..."
+
+#, python-format
+msgid ""
+"%s\n"
+"Press the green button to try again..."
+msgstr ""
+"%s\n"
+"Appuyez sur le bouton vert pour essayer à nouveau..."
+
+msgid ">= 128 kbps"
+msgstr ">= 128 kbps"
+
+msgid ">= 192 kbps"
+msgstr ">= 192 kbps"
+
+msgid ">= 256 kbps"
+msgstr ">= 256 kbps"
+
+msgid ">= 64 kbps"
+msgstr ">= 64 kbps"
+
+msgid "About SHOUTcast"
+msgstr ""
+
+msgid "Activate Picture in Picture"
+msgstr "Activer l'incrustation d'image"
+
+msgid "Add current stream to favorites"
+msgstr "Ajouter la liste de lecture sélectionnée au favori"
+
+msgid "Add selected genre to favorites"
+msgstr "Ajouter le genre sélectionné au favori"
+
+msgid "Add selected station to favorites"
+msgstr "Ajouter la station sélectionnée au favori"
+
+msgid "Add sequence number to output file"
+msgstr "Ajouter un numéro de séquence au fichier créé"
+
+msgid "All"
+msgstr "Tous"
+
+msgid "Audio format"
+msgstr ""
+
+#, python-format
+msgid "Audio: %s"
+msgstr "Audio: %s"
+
+msgid "Author"
+msgstr ""
+
+msgid "Back to all favorites"
+msgstr ""
+
+msgid "Bit rate"
+msgstr "Taux de streaming"
+
+#, python-format
+msgid "Bit rate: %s kbps"
+msgstr "Bit rate: %s kbps"
+
+msgid "Choose action:"
+msgstr "Choisissez l’action :"
+
+msgid "Close"
+msgstr ""
+
+msgid "Contributors"
+msgstr ""
+
+msgid "Cover"
+msgstr ""
+
+msgid "Create a directory for each stream"
+msgstr "Créer un répertoire pour chaque stream"
+
+msgid "Disable Picture in Picture"
+msgstr "Désactiver l'incrustation d'image"
+
+msgid "Dissolve group, keep the favorites"
+msgstr ""
+
+msgid "Do not play this favorite at start"
+msgstr ""
+
+msgid "Do you really want to stop the recording?"
+msgstr "Voulez-vous vraiment arrêter l'enregistrement?"
+
+msgid "Enter a new name for the favorite"
+msgstr "Entrer un nouveau nom du favori"
+
+msgid "Enter an artist or a title"
+msgstr ""
+
+msgid "Enter in minutes (0 means unlimited)"
+msgstr "Entré en minutres (0 signifie infini)"
+
+msgid "Enter text to search for"
+msgstr "Entre le texte à rechercher"
+
+msgid "Enter the name of the group"
+msgstr ""
+
+#, python-format
+msgid "Error creating directory %s!"
+msgstr "Échec de la création du répertoire %s!"
+
+msgid "Every station gets its own folder in the recording location."
+msgstr ""
+
+msgid "Favorite list"
+msgstr "Liste des favoris"
+
+#, python-format
+msgid "Favorite list: %s"
+msgstr ""
+
+msgid "Favorites"
+msgstr "Favoris"
+
+msgid "First favorite"
+msgstr ""
+
+msgid "Genres"
+msgstr "Genres"
+
+#, python-format
+msgid "Getting %s"
+msgstr "Réception de %s"
+
+msgid "Getting SHOUTcast genre list..."
+msgstr "Réception de la liste des genres SHOUTcast..."
+
+#, python-format
+msgid ""
+"Getting stream data from\n"
+"%s"
+msgstr ""
+"Réception des données de streaming depuis\n"
+"%s"
+
+msgid "Hide"
+msgstr "Cacher"
+
+msgid "Hide stations with a lower bit rate."
+msgstr ""
+
+msgid "License"
+msgstr ""
+
+msgid "Listen to SHOUTcast internet radio"
+msgstr "écouter une radio SHOUTcast internet"
+
+#, python-format
+msgid "Listeners: %s"
+msgstr ""
+
+msgid "Load the open station list again after this time."
+msgstr ""
+
+msgid "Menu PiP"
+msgstr "Menu PiP"
+
+msgid "Move Picture in Picture"
+msgstr "Déplacer l'incrustation d'image"
+
+msgid "Move selected favorite to a group"
+msgstr ""
+
+msgid "New group"
+msgstr ""
+
+msgid "No group"
+msgstr ""
+
+msgid "No stations found."
+msgstr ""
+
+msgid "No stream data found..."
+msgstr "Aucune donnée de streaming trouvée..."
+
+msgid "Number the files in the order they were recorded."
+msgstr ""
+
+msgid "Off"
+msgstr "Off"
+
+msgid "Only running streams can be recorded!"
+msgstr "Seul les streams en cours peuvent être enregistrés!"
+
+msgid "Only show stations with this audio format."
+msgstr ""
+
+msgid "Play a favorite when the plugin is opened. Select it in the favorites with the menu key: 'Play this favorite at start'."
+msgstr ""
+
+msgid "Play at start"
+msgstr ""
+
+msgid "Play this favorite at start"
+msgstr ""
+
+msgid "Press OK to select the folder for recordings."
+msgstr ""
+
+msgid "Record"
+msgstr "Enregistrer"
+
+msgid "Record everything into one file instead of one file per title."
+msgstr ""
+
+msgid "Record to a single file, name with timestamp"
+msgstr "Ripper dans un fichier unique, le nom est horodaté"
+
+msgid "Recording"
+msgstr ""
+
+msgid "Recording length"
+msgstr "Longueur de l'enregistrement"
+
+msgid "Recording location"
+msgstr "Localisation des enregistrements"
+
+msgid "Reload station list"
+msgstr "Relire la liste des stations"
+
+msgid "Remove selected favorite"
+msgstr "supprimer la liste des favoris courante"
+
+msgid "Rename group"
+msgstr ""
+
+msgid "Rename selected favorite"
+msgstr "renommer la liste des favoris courante"
+
+msgid "SHOUTcast genre list"
+msgstr "Liste des genres SHOUTcast"
+
+msgid "SHOUTcast settings"
+msgstr "SHOUTcast configuration"
+
+#, python-format
+msgid "SHOUTcast station list for %s"
+msgstr "Liste des stations SHOUTcast pour %s"
+
+msgid "Screen saver"
+msgstr ""
+
+msgid "Search"
+msgstr "Rechercher"
+
+msgid "Search a picture for the current title on the internet and show it. Without a picture the logo of the station is shown."
+msgstr ""
+
+msgid "Search for a title that is playing now"
+msgstr ""
+
+#, python-format
+msgid "Searching SHOUTcast for %s..."
+msgstr "Recherche sur SHOUTcast pour %s..."
+
+msgid "Select a group"
+msgstr ""
+
+msgid "Select the recording folder for streamripper"
+msgstr "Sélectionner le chemin d'enregistrement pour streamripper"
+
+msgid "Selected favorite"
+msgstr ""
+
+msgid "Settings"
+msgstr "Configuration"
+
+msgid "Show cover"
+msgstr "Afficher pochette"
+
+msgid "Show in extensions menu"
+msgstr "Afficher dans le menu extensions"
+
+msgid "Show large cover"
+msgstr ""
+
+msgid "Show only the title, the station and the cover on a black screen when no key was pressed for this time. Their place changes."
+msgstr ""
+
+msgid "Show the plugin in the extensions menu too. A change needs a restart of the user interface."
+msgstr ""
+
+msgid "Source code"
+msgstr ""
+
+msgid "Start a station first!"
+msgstr "Première lecture en streaming !"
+
+msgid "Station being recorded"
+msgstr "Enregistrement d'une radion streamée"
+
+msgid "Station list"
+msgstr ""
+
+#, python-format
+msgid "Station: %s"
+msgstr "Station: %s"
+
+msgid "Stations"
+msgstr "Stations"
+
+msgid "Stop recording"
+msgstr "Arrêter enregistrement"
+
+msgid "Thanks to"
+msgstr ""
+
+msgid "The stream has ended, playback stopped!"
+msgstr "La lecture du stream a été interrompue, lecture du stream arrêté!"
+
+#, python-format
+msgid "This receiver cannot decode %s streams!"
+msgstr ""
+
+#, python-format
+msgid "Title: %s"
+msgstr "Titre: %s"
+
+msgid "Title: n/a"
+msgstr "Titre: p/a"
+
+msgid "Top 500 stations"
+msgstr ""
+
+msgid "Version"
+msgstr ""
+
+msgid "Zap focus to Picture in Picture"
+msgstr "Zapper dans l’image dans l’image (PiP)"
+
+msgid "Zap focus to main screen"
+msgstr "Zapper sur l’écran principal"
+
+msgid "every five minutes"
+msgstr "chaque cinq minutes"
+
+msgid "every minute"
+msgstr "chaque minute"
+
+msgid "every three minutes"
+msgstr "chaque trois minutes"
+
+#, python-format
+msgid "genre %s"
+msgstr "genre: %s"
+
+#, python-format
+msgid "search term %s"
+msgstr "critère de recherche: %s"
+
+msgid "streamripper not installed!"
+msgstr "streamripper non installé !"
+
+#, python-format
+msgid "title %s"
+msgstr ""

@@ -1,0 +1,15 @@
+<setupxml>
+	<setup key="shoutcast" title="SHOUTcast settings">
+		<item level="0" text="Show cover" description="Search a picture for the current title on the internet and show it. Without a picture the logo of the station is shown.">config.plugins.shoutcast.showcover</item>
+		<item level="0" text="Show in extensions menu" description="Show the plugin in the extensions menu too. A change needs a restart of the user interface.">config.plugins.shoutcast.showinextensions</item>
+		<item level="0" text="Bit rate" description="Hide stations with a lower bit rate.">config.plugins.shoutcast.streamingrate</item>
+		<item level="0" text="Audio format" description="Only show stations with this audio format.">config.plugins.shoutcast.audioformat</item>
+		<item level="0" text="Reload station list" description="Load the open station list again after this time.">config.plugins.shoutcast.reloadstationlist</item>
+		<item level="0" text="Play at start" description="Play a favorite when the plugin is opened. Select it in the favorites with the menu key: 'Play this favorite at start'.">config.plugins.shoutcast.autoplay</item>
+		<item level="0" text="Screen saver" description="Show only the title, the station and the cover on a black screen when no key was pressed for this time. Their place changes.">config.plugins.shoutcast.screensaver</item>
+		<item level="0" text="Recording location" description="Press OK to select the folder for recordings.">config.plugins.shoutcast.dirname</item>
+		<item level="0" text="Record to a single file, name with timestamp" description="Record everything into one file instead of one file per title.">config.plugins.shoutcast.riptosinglefile</item>
+		<item level="0" text="Create a directory for each stream" description="Every station gets its own folder in the recording location.">config.plugins.shoutcast.createdirforeachstream</item>
+		<item level="0" text="Add sequence number to output file" description="Number the files in the order they were recorded.">config.plugins.shoutcast.addsequenceoutputfile</item>
+	</setup>
+</setupxml>

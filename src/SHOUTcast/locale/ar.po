@@ -1,0 +1,392 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: shoutcast\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-30 20:18+0100\n"
+"PO-Revision-Date: \n"
+"Last-Translator: mosad - مساعد الجعيد <abo-mishal@hotmail.com>\n"
+"Language-Team: mosad - مساعد الجعيد\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-Basepath: .\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5);\n"
+"X-Generator: Poedit 2.4.1\n"
+"X-Poedit-SearchPath-0: ../src\n"
+
+#, python-format
+msgid "%d minutes"
+msgstr ""
+
+#, python-format
+msgid ""
+"%s\n"
+"Press OK to try again..."
+msgstr ""
+"%s\n"
+"اضغط موافق للمحاولة مرة أخرى..."
+
+#, python-format
+msgid ""
+"%s\n"
+"Press the green button to try again..."
+msgstr ""
+"%s\n"
+"اضغط على الزر الأخضر للمحاولة مرة أخرى..."
+
+msgid ">= 128 kbps"
+msgstr ">= 128 كيلو بايت في الثانية"
+
+msgid ">= 192 kbps"
+msgstr ">= 192 كيلو بايت في الثانية"
+
+msgid ">= 256 kbps"
+msgstr ">= 256 كيلو بايت في الثانية"
+
+msgid ">= 64 kbps"
+msgstr ">= 64 كيلو بايت في الثانية"
+
+msgid "About SHOUTcast"
+msgstr ""
+
+msgid "Activate Picture in Picture"
+msgstr "تفعيل قناة داخل قناة"
+
+msgid "Add current stream to favorites"
+msgstr "إضافة قناة الايبي المشغلة حاليا إلى المفضلة"
+
+msgid "Add selected genre to favorites"
+msgstr "إضافة النوع المحدد الحالي إلى المفضلة"
+
+msgid "Add selected station to favorites"
+msgstr "إضافة محطة محددة حالية إلى المفضلة"
+
+msgid "Add sequence number to output file"
+msgstr "إضافة رقم التسلسل إلى ملف الإخراج"
+
+msgid "All"
+msgstr "الكل"
+
+msgid "Audio format"
+msgstr ""
+
+#, python-format
+msgid "Audio: %s"
+msgstr "الصوت: %s"
+
+msgid "Author"
+msgstr ""
+
+msgid "Back to all favorites"
+msgstr ""
+
+msgid "Bit rate"
+msgstr "معدل البث"
+
+#, python-format
+msgid "Bit rate: %s kbps"
+msgstr "معدل البت: %s كيلو بايت في الثانية"
+
+msgid "Choose action:"
+msgstr "اختر الإجراء:"
+
+msgid "Close"
+msgstr ""
+
+msgid "Contributors"
+msgstr ""
+
+msgid "Cover"
+msgstr ""
+
+msgid "Create a directory for each stream"
+msgstr "إنشاء مسار لكل قناة تدفق"
+
+msgid "Disable Picture in Picture"
+msgstr "تعطيل قناة داخل قناة"
+
+msgid "Dissolve group, keep the favorites"
+msgstr ""
+
+msgid "Do not play this favorite at start"
+msgstr ""
+
+msgid "Do you really want to stop the recording?"
+msgstr "هل تريد حقاً إيقاف التسجيل؟"
+
+msgid "Enter a new name for the favorite"
+msgstr "إدخال اسم جديد للعنصر المفضل"
+
+msgid "Enter an artist or a title"
+msgstr ""
+
+msgid "Enter in minutes (0 means unlimited)"
+msgstr "أدخل في دقائق (0 يعني غير محدود)"
+
+msgid "Enter text to search for"
+msgstr "إدخال نص للبحث عن"
+
+msgid "Enter the name of the group"
+msgstr ""
+
+#, python-format
+msgid "Error creating directory %s!"
+msgstr "خطأ في إنشاء %s المسار!"
+
+msgid "Every station gets its own folder in the recording location."
+msgstr ""
+
+msgid "Favorite list"
+msgstr "القائمة المفضلة"
+
+#, python-format
+msgid "Favorite list: %s"
+msgstr ""
+
+msgid "Favorites"
+msgstr "المفضلة"
+
+msgid "First favorite"
+msgstr ""
+
+msgid "Genres"
+msgstr "النوع"
+
+#, python-format
+msgid "Getting %s"
+msgstr "الحصول على %s"
+
+msgid "Getting SHOUTcast genre list..."
+msgstr "الحصول على قائمة أنواع البث المنتج..."
+
+#, python-format
+msgid ""
+"Getting stream data from\n"
+"%s"
+msgstr ""
+"الحصول على بيانات التدفق من\n"
+"%s"
+
+msgid "Hide"
+msgstr "إخفاء"
+
+msgid "Hide stations with a lower bit rate."
+msgstr ""
+
+msgid "License"
+msgstr ""
+
+msgid "Listen to SHOUTcast internet radio"
+msgstr "الاستماع إلى قنوات راديو الإنترنت"
+
+#, python-format
+msgid "Listeners: %s"
+msgstr ""
+
+msgid "Load the open station list again after this time."
+msgstr ""
+
+msgid "Menu PiP"
+msgstr "قائمة خاصية قناة داخل قناة"
+
+msgid "Move Picture in Picture"
+msgstr "تحريك قناة داخل قناة"
+
+msgid "Move selected favorite to a group"
+msgstr ""
+
+msgid "New group"
+msgstr ""
+
+msgid "No group"
+msgstr ""
+
+msgid "No stations found."
+msgstr ""
+
+msgid "No stream data found..."
+msgstr "لا يوجد بيانات قنوات تدفق تم العثور عليها..."
+
+msgid "Number the files in the order they were recorded."
+msgstr ""
+
+msgid "Off"
+msgstr "لا يعمل"
+
+msgid "Only running streams can be recorded!"
+msgstr "يمكن تسجيل البث الجاري فقط!"
+
+msgid "Only show stations with this audio format."
+msgstr ""
+
+msgid "Play a favorite when the plugin is opened. Select it in the favorites with the menu key: 'Play this favorite at start'."
+msgstr ""
+
+msgid "Play at start"
+msgstr ""
+
+msgid "Play this favorite at start"
+msgstr ""
+
+msgid "Press OK to select the folder for recordings."
+msgstr ""
+
+msgid "Record"
+msgstr "تسجيل"
+
+msgid "Record everything into one file instead of one file per title."
+msgstr ""
+
+msgid "Record to a single file, name with timestamp"
+msgstr "نسخ إلى ملف واحد ، الاسم مختوم بطابع زمني"
+
+msgid "Recording"
+msgstr ""
+
+msgid "Recording length"
+msgstr "طول التسجيل"
+
+msgid "Recording location"
+msgstr "موقع التسجيل"
+
+msgid "Reload station list"
+msgstr "إعادة تحميل قائمة المحطات"
+
+msgid "Remove selected favorite"
+msgstr "إزالة المفضلة المحددة الحالية"
+
+msgid "Rename group"
+msgstr ""
+
+msgid "Rename selected favorite"
+msgstr "إعادة تسمية المفضلة المحددة الحالية"
+
+msgid "SHOUTcast genre list"
+msgstr "قائمة أنواع البث المنتج"
+
+msgid "SHOUTcast settings"
+msgstr "ضبط قائمة أنواع البث المنتج"
+
+#, python-format
+msgid "SHOUTcast station list for %s"
+msgstr "قائمة محظة البث المنتج لـ %s"
+
+msgid "Screen saver"
+msgstr ""
+
+msgid "Search"
+msgstr "بحث"
+
+msgid "Search a picture for the current title on the internet and show it. Without a picture the logo of the station is shown."
+msgstr ""
+
+msgid "Search for a title that is playing now"
+msgstr ""
+
+#, python-format
+msgid "Searching SHOUTcast for %s..."
+msgstr "البحث في البث المنتج %s..."
+
+msgid "Select a group"
+msgstr ""
+
+msgid "Select the recording folder for streamripper"
+msgstr "حدد مسار السجل للتدفق المختار"
+
+msgid "Selected favorite"
+msgstr ""
+
+msgid "Settings"
+msgstr "الاعدادات"
+
+msgid "Show cover"
+msgstr "عرض غلاف الأفلام"
+
+msgid "Show in extensions menu"
+msgstr "عرض في الملحقات في القائمة"
+
+msgid "Show large cover"
+msgstr ""
+
+msgid "Show only the title, the station and the cover on a black screen when no key was pressed for this time. Their place changes."
+msgstr ""
+
+msgid "Show the plugin in the extensions menu too. A change needs a restart of the user interface."
+msgstr ""
+
+msgid "Source code"
+msgstr ""
+
+msgid "Start a station first!"
+msgstr "أولا تشغيل قنوات المشاركة!"
+
+msgid "Station being recorded"
+msgstr "محطة بث التسجيل"
+
+msgid "Station list"
+msgstr ""
+
+#, python-format
+msgid "Station: %s"
+msgstr "المحطة: %s"
+
+msgid "Stations"
+msgstr "محطات"
+
+msgid "Stop recording"
+msgstr "إيقاف التسجيل"
+
+msgid "Thanks to"
+msgstr ""
+
+msgid "The stream has ended, playback stopped!"
+msgstr "توقف البث عن التشغيل ، توقف تشغيل التدفق!"
+
+#, python-format
+msgid "This receiver cannot decode %s streams!"
+msgstr ""
+
+#, python-format
+msgid "Title: %s"
+msgstr "العنوان: %s"
+
+msgid "Title: n/a"
+msgstr "العنوان: لا شئ"
+
+msgid "Top 500 stations"
+msgstr ""
+
+msgid "Version"
+msgstr ""
+
+msgid "Zap focus to Picture in Picture"
+msgstr "مركز التنقل إلى قناة داخل قناة"
+
+msgid "Zap focus to main screen"
+msgstr "مركز التنقل إلى الشاشة الرئيسية"
+
+msgid "every five minutes"
+msgstr "كل خمس دقائق"
+
+msgid "every minute"
+msgstr "كل دقيقة"
+
+msgid "every three minutes"
+msgstr "كل ثلاث دقائق"
+
+#, python-format
+msgid "genre %s"
+msgstr "النوع %s"
+
+#, python-format
+msgid "search term %s"
+msgstr "معايير البحث %s"
+
+msgid "streamripper not installed!"
+msgstr "تيار التدفق غير مثبت!"
+
+#, python-format
+msgid "title %s"
+msgstr ""
